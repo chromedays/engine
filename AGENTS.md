@@ -20,6 +20,12 @@ content.
 under it, so the reader sees what is meant without opening the file.
 - Give me a TL;DR in ASD-STE100 Simplified Technical English in your response in english, and translate it into korean in your response in korean.
 
+## Self-Correction (`AGENTS.md`)
+When the user corrects you, rejects an approach, or you make the same mistake twice:
+1. Check if the fix is a lasting preference, repo convention, or workflow rule (skip one-off task details).
+2. Add or update one concise, imperative bullet in the right section of `AGENTS.md` (replace conflicting rules instead of appending duplicates).
+3. Show the exact line changed at the end of your reply so the user can revert it if needed.
+
 ## Project
 
 nv ("night view") is a C17 rendering engine that runs in the browser and on Windows from one source. The web build
