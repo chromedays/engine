@@ -6,6 +6,10 @@ Guidance for AI coding agents working in this repository.
 
 - Answer in both English and Korean in every response. Write the English version first, then the
 Korean version with the same content.
+- Exception (mobile): when the user is interacting on mobile (e.g. says they are on mobile/phone,
+or continues a mobile session), answer in Korean only and keep the response within ~550 characters
+(including spaces) so it fits on one mobile screen without scrolling. Put longer details in an
+artifact when needed.
 - Commit messages and code comments stay in English.
 - Commit messages have no `Co-Authored-By` trailer and name no model.
 - Branch names have no `claude` prefix.
